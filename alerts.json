@@ -4,6 +4,28 @@
   "note": "Feed operativo HSEC. Solo Alertas Amarillas y Rojas SENAPRED. Distingue fecha oficial y verificacion. history = boletines oficiales de cada alerta; recentChanges = cancelaciones oficiales de los ultimos 14 dias.",
   "alerts": [
     {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-PUTAENDO-POR-DESBORDE-2026-11-30-01-34-",
+      "level": "Roja",
+      "hazard": "Desborde",
+      "region": "Región de Valparaíso",
+      "communes": [
+        "Putaendo"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Se declara Alerta Roja para la comuna de Putaendo por desborde",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
+      "officialDeclaredAt": "30-11-2026 01:19",
+      "officialUpdatedAt": "",
+      "verifiedAt": "30-11-2026 12:42",
+      "history": [
+        {
+          "at": "30-11-2026 01:19",
+          "level": "Roja",
+          "action": "Se declara Alerta Roja"
+        }
+      ]
+    },
+    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-ALTO-DEL-CARMEN-POR-DESBORDE-2026-11-10",
       "level": "Roja",
       "hazard": "Desborde",
@@ -16,7 +38,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "27-11-2026 18:13",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -79,7 +101,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "25-11-2026 13:09",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -146,7 +168,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -173,7 +195,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -205,7 +227,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -221,14 +243,15 @@
       "region": "Región de Valparaíso",
       "communes": [
         "Los Andes",
-        "San Esteban"
+        "San Esteban",
+        "Panquehue"
       ],
       "source": "SENAPRED - Alerta Amarilla oficial",
       "detail": "Se declara Alerta Amarilla para las comunas de Los Andes y San Esteban por crecida",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
       "officialDeclaredAt": "29-11-2026 00:13",
-      "officialUpdatedAt": "29-11-2026 19:16",
-      "verifiedAt": "29-11-2026 22:27",
+      "officialUpdatedAt": "30-11-2026 02:07",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "29-11-2026 00:13",
@@ -239,6 +262,11 @@
           "at": "29-11-2026 19:16",
           "level": "Amarilla",
           "action": "Monitoreo Alerta Amarilla"
+        },
+        {
+          "at": "30-11-2026 02:07",
+          "level": "Amarilla",
+          "action": "Se modifica Alerta Amarilla"
         }
       ]
     },
@@ -255,7 +283,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "15-11-2026 20:52",
       "officialUpdatedAt": "25-11-2026 22:30",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -294,7 +322,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "18-11-2026 13:00",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -333,7 +361,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "29-11-2026 22:27",
+      "verifiedAt": "30-11-2026 12:42",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -376,25 +404,24 @@
   "recentChanges": [],
   "preventive": [
     {
-      "at": "29-11-2026 20:15",
+      "at": "30-11-2026 02:39",
       "hazard": "Crecida",
       "region": "Región de Valparaíso",
       "communes": [
-        "Quillota",
+        "Putaendo",
+        "Panquehue",
         "Limache",
         "Concón",
         "Quintero",
-        "Panquehue",
         "Catemu",
         "Llaillay",
         "San Felipe",
-        "Santa María",
-        "Putaendo"
+        "Santa María"
       ],
       "regions": [
         "05"
       ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para la Provincia de San Felipe y las comunas de Quillota, Limache, Concón y Quintero por crecida",
+      "detail": "Se modifica Alerta Temprana Preventiva para la Provincia de San Felipe, a excepción de las comunas de Putaendo y Panquehue; y las comunas de Quillota, Limache, Concón y Quintero por crecida",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-san-felipe-y-las-comunas-de-los-andes-san-esteban-quillota-limache-concon-y-quintero-por-crecida-2026-11-28-22-20-23"
     },
     {
@@ -517,5 +544,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-nacional-por-calor-2026-11-01-19-51-37"
     }
   ],
-  "generatedAt": "2026-11-29T22:27:42-03:00"
+  "generatedAt": "2026-11-30T12:42:48-03:00"
 }
