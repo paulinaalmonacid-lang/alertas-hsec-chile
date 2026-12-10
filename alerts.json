@@ -16,7 +16,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "02-12-2026 18:30",
       "officialUpdatedAt": "03-12-2026 15:10",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -51,73 +51,6 @@
       ]
     },
     {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-ALTO-DEL-CARMEN-POR-DESBORDE-2026-11-10",
-      "level": "Roja",
-      "hazard": "Desborde",
-      "region": "Región de Atacama",
-      "communes": [
-        "Alto del Carmen"
-      ],
-      "source": "SENAPRED - Alerta Roja oficial",
-      "detail": "Se declara alerta roja para la comuna de Alto del Carmen por desborde",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
-      "officialDeclaredAt": "10-11-2026 18:41",
-      "officialUpdatedAt": "07-12-2026 20:23",
-      "verifiedAt": "09-12-2026 09:56",
-      "history": [
-        {
-          "at": "10-11-2026 18:41",
-          "level": "Roja",
-          "action": "Se declara alerta roja"
-        },
-        {
-          "at": "11-11-2026 00:49",
-          "level": "Roja",
-          "action": "Monitoreo Alerta roja"
-        },
-        {
-          "at": "11-11-2026 13:45",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "11-11-2026 22:53",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "16-11-2026 16:14",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "18-11-2026 18:23",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "20-11-2026 19:48",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "27-11-2026 18:13",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "04-12-2026 19:11",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "07-12-2026 20:23",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        }
-      ]
-    },
-    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-COMUNA-DE-MONTE-PATRIA-POR-CRECIDA-2026-11-06",
       "level": "Roja",
       "hazard": "Desborde",
@@ -135,8 +68,8 @@
       "detail": "Se declara Alerta Roja para la comuna de Monte Patria por desborde y cancela Alerta Amarilla por crecida",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
-      "officialUpdatedAt": "05-12-2026 12:37",
-      "verifiedAt": "09-12-2026 09:56",
+      "officialUpdatedAt": "09-12-2026 18:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -202,6 +135,83 @@
           "at": "05-12-2026 12:37",
           "level": "Roja",
           "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "09-12-2026 12:10",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "09-12-2026 18:56",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-ALTO-DEL-CARMEN-POR-DESBORDE-2026-11-10",
+      "level": "Roja",
+      "hazard": "Desborde",
+      "region": "Región de Atacama",
+      "communes": [
+        "Alto del Carmen"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Se declara alerta roja para la comuna de Alto del Carmen por desborde",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
+      "officialDeclaredAt": "10-11-2026 18:41",
+      "officialUpdatedAt": "07-12-2026 20:23",
+      "verifiedAt": "10-12-2026 01:17",
+      "history": [
+        {
+          "at": "10-11-2026 18:41",
+          "level": "Roja",
+          "action": "Se declara alerta roja"
+        },
+        {
+          "at": "11-11-2026 00:49",
+          "level": "Roja",
+          "action": "Monitoreo Alerta roja"
+        },
+        {
+          "at": "11-11-2026 13:45",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "11-11-2026 22:53",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "16-11-2026 16:14",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "18-11-2026 18:23",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "20-11-2026 19:48",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "27-11-2026 18:13",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "04-12-2026 19:11",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "07-12-2026 20:23",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
         }
       ]
     },
@@ -218,7 +228,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-putaendo-por-desborde-2026-11-30-01-34-12",
       "officialDeclaredAt": "30-11-2026 01:19",
       "officialUpdatedAt": "",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "30-11-2026 01:19",
@@ -240,7 +250,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -267,7 +277,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -299,7 +309,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -326,7 +336,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-antofagasta-y-tocopilla-por-calor-intenso-2026-12-07-17-10-55",
       "officialDeclaredAt": "07-12-2026 17:08",
       "officialUpdatedAt": "",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "07-12-2026 17:08",
@@ -350,7 +360,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -388,7 +398,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-los-andes-y-san-esteban-por-crecida-2026-11-29-00-20-25",
       "officialDeclaredAt": "29-11-2026 00:13",
       "officialUpdatedAt": "04-12-2026 18:31",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "29-11-2026 00:13",
@@ -447,7 +457,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "09-12-2026 09:56",
+      "verifiedAt": "10-12-2026 01:17",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -490,28 +500,61 @@
   "recentChanges": [],
   "preventive": [
     {
-      "at": "08-12-2026 18:43",
-      "hazard": "Tormentas eléctricas",
-      "region": "Región de La Araucanía",
+      "at": "09-12-2026 19:45",
+      "hazard": "Evento meteorológico",
+      "region": "Región de O'Higgins",
       "communes": [
-        "Collipulli",
-        "Curacautín",
-        "Lonquimay",
-        "Melipeuco",
-        "Cunco",
-        "Vilcún",
-        "Pucón",
-        "Villarrica",
-        "Curarrehue"
+        "Marchigüe",
+        "Codegua",
+        "Coinco",
+        "Coltauco",
+        "Graneros",
+        "Malloa",
+        "Peumo",
+        "Pichidegua",
+        "Rancagua",
+        "Requínoa",
+        "Mostazal",
+        "San Vicente",
+        "Nancagua",
+        "Peralillo",
+        "Placilla",
+        "Pumanque",
+        "Paredones",
+        "Pichilemu",
+        "Litueche",
+        "Navidad",
+        "La Estrella",
+        "Doñihue",
+        "Olivar",
+        "Rengo",
+        "Santa Cruz",
+        "Palmilla",
+        "Quinta de Tilcoco",
+        "Machalí",
+        "Las Cabras",
+        "Chimbarongo",
+        "Lolol",
+        "Chépica",
+        "San Fernando"
       ],
       "regions": [
-        "09"
+        "06"
       ],
-      "detail": "Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-collipulli-curacautin-lonquimay-melipeuco-cunco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-08-18-45-44"
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de O'Higgins por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-evento-meteorologico-2026-12-09-19-47-44"
     },
     {
-      "at": "08-12-2026 17:06",
+      "at": "09-12-2026 19:38",
+      "hazard": "Evento meteorológico",
+      "region": "",
+      "communes": [],
+      "regions": [],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de Valparaíso, excepto Provincia de Isla de Pascua, por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50"
+    },
+    {
+      "at": "09-12-2026 19:23",
       "hazard": "Evento meteorológico",
       "region": "Región de Los Lagos",
       "communes": [
@@ -553,7 +596,235 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07"
     },
     {
-      "at": "08-12-2026 14:48",
+      "at": "09-12-2026 19:04",
+      "hazard": "Tormentas eléctricas",
+      "region": "Región de Los Ríos",
+      "communes": [
+        "La Unión",
+        "Los Lagos",
+        "Máfil",
+        "Paillaco",
+        "Lanco",
+        "Panguipulli",
+        "Río Bueno",
+        "Mariquina",
+        "Corral",
+        "Valdivia",
+        "Lago Ranco",
+        "Futrono"
+      ],
+      "regions": [
+        "14"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de Los Ríos por tormentas eléctricas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-tormentas-electricas-2026-12-09-19-06-04"
+    },
+    {
+      "at": "09-12-2026 16:46",
+      "hazard": "Evento meteorológico",
+      "region": "Región Metropolitana",
+      "communes": [
+        "San Joaquín",
+        "San Miguel",
+        "San Ramón",
+        "Independencia",
+        "La Cisterna",
+        "Peñalolén",
+        "Providencia",
+        "La Reina",
+        "Calera de Tango",
+        "Colina",
+        "Santiago",
+        "Lampa",
+        "Pirque",
+        "Puente Alto",
+        "Huechuraba",
+        "San Bernardo",
+        "Curacaví",
+        "María Pinto",
+        "Cerrillos",
+        "Cerro Navia",
+        "Vitacura",
+        "Conchalí",
+        "El Bosque",
+        "Estación Central",
+        "La Florida",
+        "La Granja",
+        "La Pintana",
+        "Las Condes",
+        "Lo Barnechea",
+        "Lo Espejo",
+        "Lo Prado",
+        "Macul",
+        "Maipú",
+        "Ñuñoa",
+        "Pedro Aguirre Cerda",
+        "Pudahuel",
+        "Quilicura",
+        "Quinta Normal",
+        "Recoleta",
+        "Renca",
+        "El Monte",
+        "Padre Hurtado",
+        "Peñaflor",
+        "Talagante",
+        "Paine",
+        "Isla de Maipo",
+        "Buin",
+        "San José de Maipo",
+        "Tiltil",
+        "Melipilla",
+        "San Pedro",
+        "Alhué"
+      ],
+      "regions": [
+        "13"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región Metropolitana por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-12-09-16-48-36"
+    },
+    {
+      "at": "09-12-2026 16:30",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Ñuble",
+      "communes": [
+        "Bulnes",
+        "Chillán Viejo",
+        "Chillán",
+        "Yungay",
+        "Quillón",
+        "San Carlos",
+        "Treguaco",
+        "Ranquil",
+        "Portezuelo",
+        "Cobquecura",
+        "Quirihue",
+        "Coelemu",
+        "Ninhue",
+        "Pinto",
+        "San Ignacio",
+        "Pemuco",
+        "San Nicolás",
+        "San Fabián",
+        "Ñiquén",
+        "El Carmen",
+        "Coihueco"
+      ],
+      "regions": [
+        "16"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de Ñuble por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-evento-meteorologico-2026-12-09-16-33-19"
+    },
+    {
+      "at": "09-12-2026 16:07",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Coquimbo",
+      "communes": [
+        "Combarbalá",
+        "Illapel",
+        "La Higuera",
+        "Monte Patria",
+        "Paihuano",
+        "Río Hurtado",
+        "Salamanca",
+        "Vicuña"
+      ],
+      "regions": [
+        "04"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49"
+    },
+    {
+      "at": "09-12-2026 14:40",
+      "hazard": "Evento meteorológico",
+      "region": "Región del Biobío",
+      "communes": [
+        "Cañete",
+        "Contulmo",
+        "Curanilahue",
+        "Lebu",
+        "Los Alamos",
+        "Laja",
+        "Los Angeles",
+        "Mulchén",
+        "Nacimiento",
+        "Negrete",
+        "Quilaco",
+        "Quilleco",
+        "San Rosendo",
+        "Tucapel",
+        "Chiguayante",
+        "Concepción",
+        "Coronel",
+        "Florida",
+        "Hualqui",
+        "Lota",
+        "San Pedro de la Paz",
+        "Santa Juana",
+        "Yumbel",
+        "Cabrero",
+        "Antuco",
+        "Alto Biobío",
+        "Tirúa",
+        "Hualpén",
+        "Talcahuano",
+        "Penco",
+        "Tomé",
+        "Arauco",
+        "Santa Bárbara"
+      ],
+      "regions": [
+        "08"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región del Biobío por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-evento-meteorologico-2026-12-09-14-43-09"
+    },
+    {
+      "at": "09-12-2026 14:03",
+      "hazard": "Evento meteorológico",
+      "region": "Región del Maule",
+      "communes": [
+        "Curepto",
+        "Empedrado",
+        "Pencahue",
+        "Linares",
+        "Longaví",
+        "Talca",
+        "Chanco",
+        "Pelluhue",
+        "Constitución",
+        "Licantén",
+        "Vichuquén",
+        "Cauquenes",
+        "Río Claro",
+        "Pelarco",
+        "San Javier",
+        "Villa Alegre",
+        "Yerbas Buenas",
+        "Maule",
+        "San Rafael",
+        "Sagrada Familia",
+        "Retiro",
+        "Curicó",
+        "Molina",
+        "Colbún",
+        "San Clemente",
+        "Hualañé",
+        "Rauco",
+        "Teno",
+        "Romeral",
+        "Parral"
+      ],
+      "regions": [
+        "07"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región del Maule por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-evento-meteorologico-2026-12-09-14-05-43"
+    },
+    {
+      "at": "09-12-2026 14:00",
       "hazard": "Evento meteorológico",
       "region": "Región de Atacama",
       "communes": [
@@ -566,11 +837,32 @@
       "regions": [
         "03"
       ],
-      "detail": "Se declara Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico",
+      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
     },
     {
-      "at": "07-12-2026 11:24",
+      "at": "09-12-2026 13:25",
+      "hazard": "Viento",
+      "region": "Región de Antofagasta",
+      "communes": [
+        "María Elena",
+        "Calama",
+        "Tocopilla",
+        "Antofagasta",
+        "Mejillones",
+        "Taltal",
+        "Sierra Gorda",
+        "San Pedro de Atacama",
+        "Ollagüe"
+      ],
+      "regions": [
+        "02"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14"
+    },
+    {
+      "at": "09-12-2026 11:13",
       "hazard": "Tormentas eléctricas",
       "region": "Región de Magallanes",
       "communes": [
@@ -580,8 +872,29 @@
       "regions": [
         "12"
       ],
-      "detail": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
+      "detail": "Monitoreo Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-07-11-25-34"
+    },
+    {
+      "at": "08-12-2026 18:43",
+      "hazard": "Tormentas eléctricas",
+      "region": "Región de La Araucanía",
+      "communes": [
+        "Collipulli",
+        "Curacautín",
+        "Lonquimay",
+        "Melipeuco",
+        "Cunco",
+        "Vilcún",
+        "Pucón",
+        "Villarrica",
+        "Curarrehue"
+      ],
+      "regions": [
+        "09"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para las comunas de Collipulli, Curacautín, Lonquimay, Melipeuco, Cunco, Vilcún, Pucón, Villarrica y Curarrehue por tormentas eléctricas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-collipulli-curacautin-lonquimay-melipeuco-cunco-vilcun-pucon-villarrica-y-curarrehue-por-tormentas-electricas-2026-12-08-18-45-44"
     },
     {
       "at": "04-12-2026 19:45",
@@ -657,5 +970,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-09T09:56:12-03:00"
+  "generatedAt": "2026-12-10T01:17:52-03:00"
 }
