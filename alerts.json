@@ -16,7 +16,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "02-12-2026 18:30",
       "officialUpdatedAt": "03-12-2026 15:10",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -69,7 +69,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "10-12-2026 20:06",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -166,7 +166,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "07-12-2026 20:23",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -233,7 +233,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -260,7 +260,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -292,10 +292,60 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "19-06-2026 19:57",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-PROVINCIA-DEL-TAMARUGAL-POR-CALOR-INTENSO-202",
+      "level": "Amarilla",
+      "hazard": "Calor intenso",
+      "region": "Región de Tarapacá para la(s) provincia(s) de Tamarugal",
+      "communes": [
+        "Camiña",
+        "Colchane",
+        "Pozo Almonte",
+        "Huara",
+        "Pica"
+      ],
+      "source": "SENAPRED - Alerta Amarilla oficial",
+      "detail": "Se declara Alerta Amarilla para la Provincia del Tamarugal por calor intenso",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01",
+      "officialDeclaredAt": "12-12-2026 19:18",
+      "officialUpdatedAt": "",
+      "verifiedAt": "12-12-2026 20:13",
+      "history": [
+        {
+          "at": "12-12-2026 19:18",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-ANTOFAGASTA-SIERRA-GORDA-Y-MARIA-",
+      "level": "Amarilla",
+      "hazard": "Calor intenso",
+      "region": "Región de Antofagasta para la(s) provincia(s) de Antofagasta, Tocopilla y las comunas de Sierra Gorda, Antofagasta, María Elena",
+      "communes": [
+        "Antofagasta",
+        "Sierra Gorda",
+        "María Elena"
+      ],
+      "source": "SENAPRED - Alerta Amarilla oficial",
+      "detail": "Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+      "officialDeclaredAt": "12-12-2026 18:07",
+      "officialUpdatedAt": "",
+      "verifiedAt": "12-12-2026 20:13",
+      "history": [
+        {
+          "at": "12-12-2026 18:07",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla"
         }
@@ -316,7 +366,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -360,7 +410,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -421,7 +471,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-san-jose-de-maipo-puente-alto-pirque-la-florida-penalolen-la-reina-las-condes-lo-barnechea-vitacura-y-colina-por-evento-meteorologico-2026-12-10-18-21-56",
       "officialDeclaredAt": "10-12-2026 18:05",
       "officialUpdatedAt": "",
-      "verifiedAt": "12-12-2026 03:38",
+      "verifiedAt": "12-12-2026 20:13",
       "history": [
         {
           "at": "10-12-2026 18:05",
@@ -434,7 +484,79 @@
   "recentChanges": [],
   "preventive": [
     {
-      "at": "12-12-2026 01:36",
+      "at": "12-12-2026 18:59",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Coquimbo",
+      "communes": [
+        "Combarbalá",
+        "Illapel",
+        "La Higuera",
+        "Monte Patria",
+        "Paihuano",
+        "Río Hurtado",
+        "Salamanca",
+        "Vicuña"
+      ],
+      "regions": [
+        "04"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49"
+    },
+    {
+      "at": "12-12-2026 16:32",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Antofagasta",
+      "communes": [
+        "María Elena",
+        "Calama",
+        "Tocopilla",
+        "Antofagasta",
+        "Mejillones",
+        "Taltal",
+        "Sierra Gorda",
+        "San Pedro de Atacama",
+        "Ollagüe"
+      ],
+      "regions": [
+        "02"
+      ],
+      "detail": "Se modifica Alerta Temprana Preventiva para la Región de Antofagasta por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14"
+    },
+    {
+      "at": "12-12-2026 15:01",
+      "hazard": "Marejadas",
+      "region": "Región de Valparaíso",
+      "communes": [
+        "Juan Fernández"
+      ],
+      "regions": [
+        "05"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-2026-12-12-15-25-22"
+    },
+    {
+      "at": "12-12-2026 13:48",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Atacama",
+      "communes": [
+        "Copiapó",
+        "Tierra Amarilla",
+        "Huasco",
+        "Freirina",
+        "Vallenar",
+        "Alto del Carmen"
+      ],
+      "regions": [
+        "03"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
+    },
+    {
+      "at": "12-12-2026 01:37",
       "hazard": "Evento meteorológico",
       "region": "Región de Valparaíso",
       "communes": [
@@ -444,7 +566,7 @@
       "regions": [
         "05"
       ],
-      "detail": "Se modifica cobertura Alerta Temprana Preventiva Regional, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico",
+      "detail": "Se modifica cobertura Alerta Temprana Preventiva para la Región de Valparaíso, excepto la Provincia de Isla de Pascua y la comuna de Juan Fernández, por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-valparaiso-excepto-provincia-de-isla-de-pascua-por-evento-meteorologico-2026-12-09-19-40-50"
     },
     {
@@ -610,26 +732,6 @@
       ],
       "detail": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-07-11-21-07"
-    },
-    {
-      "at": "11-12-2026 15:45",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Coquimbo",
-      "communes": [
-        "Combarbalá",
-        "Illapel",
-        "La Higuera",
-        "Monte Patria",
-        "Paihuano",
-        "Río Hurtado",
-        "Salamanca",
-        "Vicuña"
-      ],
-      "regions": [
-        "04"
-      ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas de Combarbalá, Illapel, La Higuera, Monte Patria, Paihuano, Río Hurtado, Salamanca y Vicuña por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-evento-meteorologico-2026-12-09-16-09-49"
     },
     {
       "at": "11-12-2026 14:55",
@@ -833,45 +935,6 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-evento-meteorologico-2026-12-09-16-48-36"
     },
     {
-      "at": "10-12-2026 18:44",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Atacama",
-      "communes": [
-        "Copiapó",
-        "Tierra Amarilla",
-        "Huasco",
-        "Freirina",
-        "Vallenar",
-        "Alto del Carmen"
-      ],
-      "regions": [
-        "03"
-      ],
-      "detail": "Se modifica cobertura Alerta Temprana Preventiva para las comunas de Comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Huasco, Freirina, Vallenar y Alto del Carmen por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-evento-meteorologico-2026-12-08-14-52-01"
-    },
-    {
-      "at": "09-12-2026 13:25",
-      "hazard": "Viento",
-      "region": "Región de Antofagasta",
-      "communes": [
-        "María Elena",
-        "Calama",
-        "Tocopilla",
-        "Antofagasta",
-        "Mejillones",
-        "Taltal",
-        "Sierra Gorda",
-        "San Pedro de Atacama",
-        "Ollagüe"
-      ],
-      "regions": [
-        "02"
-      ],
-      "detail": "Se declara Alerta Temprana Preventiva para la Región de Antofagasta por viento",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-antofagasta-por-viento-2026-12-09-13-27-14"
-    },
-    {
       "at": "04-12-2026 19:45",
       "hazard": "Evento zoosanitario",
       "region": "Región de Los Ríos",
@@ -924,5 +987,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-12T03:38:05-03:00"
+  "generatedAt": "2026-12-12T20:13:31-03:00"
 }
