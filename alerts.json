@@ -4,6 +4,84 @@
   "note": "Feed operativo HSEC. Solo Alertas Amarillas y Rojas SENAPRED. Distingue fecha oficial y verificacion. history = boletines oficiales de cada alerta; recentChanges = cancelaciones oficiales de los ultimos 14 dias.",
   "alerts": [
     {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-DIEGO-DE-ALMAGRO-COPIAPO-TIERRA-A",
+      "level": "Roja",
+      "hazard": "Calor extremo",
+      "region": "Región de Atacama",
+      "communes": [
+        "Diego de Almagro",
+        "Copiapó",
+        "Tierra Amarilla",
+        "Vallenar",
+        "Alto del Carmen"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+      "officialDeclaredAt": "17-12-2026 16:56",
+      "officialUpdatedAt": "",
+      "verifiedAt": "17-12-2026 19:53",
+      "history": [
+        {
+          "at": "15-12-2026 11:43",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "17-12-2026 16:56",
+          "level": "Roja",
+          "action": "Se declara Alerta Roja"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-ANTOFAGASTA-SIERRA-GORDA-Y-MARIA-",
+      "level": "Roja",
+      "hazard": "Calor extremo",
+      "region": "Región de Antofagasta",
+      "communes": [
+        "Antofagasta",
+        "Sierra Gorda",
+        "María Elena",
+        "Calama",
+        "San Pedro de Atacama",
+        "Taltal"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
+      "officialDeclaredAt": "17-12-2026 15:53",
+      "officialUpdatedAt": "",
+      "verifiedAt": "17-12-2026 19:53",
+      "history": [
+        {
+          "at": "12-12-2026 18:07",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "15-12-2026 15:02",
+          "level": "Amarilla",
+          "action": "Se modifica cobertura de Alerta Amarilla"
+        },
+        {
+          "at": "16-12-2026 15:56",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
+        },
+        {
+          "at": "16-12-2026 21:11",
+          "level": "Amarilla",
+          "action": "Se modifica Alerta Amarilla"
+        },
+        {
+          "at": "17-12-2026 15:53",
+          "level": "Roja",
+          "action": "Se declara Alerta Roja"
+        }
+      ]
+    },
+    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-COMUNA-DE-TIERRA-AMARILLA-POR-CRECIDA-2026-11",
       "level": "Roja",
       "hazard": "Crecida",
@@ -16,7 +94,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "02-12-2026 18:30",
       "officialUpdatedAt": "03-12-2026 15:10",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -69,7 +147,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "17-12-2026 13:15",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -186,7 +264,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "15-12-2026 11:20",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -263,7 +341,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -290,7 +368,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -322,54 +400,12 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "19-06-2026 19:57",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla"
-        }
-      ]
-    },
-    {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-ANTOFAGASTA-SIERRA-GORDA-Y-MARIA-",
-      "level": "Amarilla",
-      "hazard": "Calor intenso",
-      "region": "Región de Antofagasta para la(s) provincia(s) de Antofagasta, Tocopilla y las comunas de Sierra Gorda, Antofagasta, María Elena",
-      "communes": [
-        "Antofagasta",
-        "Sierra Gorda",
-        "María Elena",
-        "Calama",
-        "San Pedro de Atacama",
-        "Taltal"
-      ],
-      "source": "SENAPRED - Alerta Amarilla oficial",
-      "detail": "Se declara Alerta Amarilla para las comunas de Antofagasta, Sierra Gorda y María Elena por calor intenso",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
-      "officialDeclaredAt": "12-12-2026 18:07",
-      "officialUpdatedAt": "16-12-2026 21:11",
-      "verifiedAt": "17-12-2026 15:38",
-      "history": [
-        {
-          "at": "12-12-2026 18:07",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        },
-        {
-          "at": "15-12-2026 15:02",
-          "level": "Amarilla",
-          "action": "Se modifica cobertura de Alerta Amarilla"
-        },
-        {
-          "at": "16-12-2026 15:56",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        },
-        {
-          "at": "16-12-2026 21:11",
-          "level": "Amarilla",
-          "action": "Se modifica Alerta Amarilla"
         }
       ]
     },
@@ -390,7 +426,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-provincia-del-tamarugal-por-calor-intenso-2026-12-12-19-20-01",
       "officialDeclaredAt": "12-12-2026 19:18",
       "officialUpdatedAt": "16-12-2026 14:19",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "12-12-2026 19:18",
@@ -424,36 +460,10 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-combarbala-illapel-la-higuera-monte-patria-paihuano-rio-hurtado-salamanca-y-vicuna-por-calor-intenso-2026-12-15-16-21-59",
       "officialDeclaredAt": "15-12-2026 16:20",
       "officialUpdatedAt": "",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "15-12-2026 16:20",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        }
-      ]
-    },
-    {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-DIEGO-DE-ALMAGRO-COPIAPO-TIERRA-A",
-      "level": "Amarilla",
-      "hazard": "Calor intenso",
-      "region": "Región de Atacama",
-      "communes": [
-        "Diego de Almagro",
-        "Copiapó",
-        "Tierra Amarilla",
-        "Vallenar",
-        "Alto del Carmen"
-      ],
-      "source": "SENAPRED - Alerta Amarilla oficial",
-      "detail": "Se declara Alerta Amarilla para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor intenso",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
-      "officialDeclaredAt": "15-12-2026 11:43",
-      "officialUpdatedAt": "",
-      "verifiedAt": "17-12-2026 15:38",
-      "history": [
-        {
-          "at": "15-12-2026 11:43",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla"
         }
@@ -474,7 +484,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -518,7 +528,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "17-12-2026 15:38",
+      "verifiedAt": "17-12-2026 19:53",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -561,7 +571,7 @@
   "recentChanges": [],
   "preventive": [
     {
-      "at": "17-12-2026 15:01",
+      "at": "17-12-2026 18:43",
       "hazard": "Evento meteorológico",
       "region": "Región de Los Lagos",
       "communes": [
@@ -601,6 +611,20 @@
       ],
       "detail": "Monitoreo Alerta Temprana Preventiva para la Región de Los Lagos por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
+    },
+    {
+      "at": "17-12-2026 17:36",
+      "hazard": "Tormentas eléctricas",
+      "region": "Región de Magallanes",
+      "communes": [
+        "Torres del Paine",
+        "Natales"
+      ],
+      "regions": [
+        "12"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la provincia de Última Esperanza por tormentas eléctricas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-ultima-esperanza-por-tormentas-electricas-2026-12-17-17-38-21"
     },
     {
       "at": "16-12-2026 16:19",
@@ -777,5 +801,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-17T15:38:20-03:00"
+  "generatedAt": "2026-12-17T19:53:59-03:00"
 }
