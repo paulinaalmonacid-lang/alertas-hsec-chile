@@ -4,42 +4,6 @@
   "note": "Feed operativo HSEC. Solo Alertas Amarillas y Rojas SENAPRED. Distingue fecha oficial y verificacion. history = boletines oficiales de cada alerta; recentChanges = cancelaciones oficiales de los ultimos 14 dias.",
   "alerts": [
     {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-DIEGO-DE-ALMAGRO-COPIAPO-TIERRA-A",
-      "level": "Roja",
-      "hazard": "Calor extremo",
-      "region": "Región de Atacama",
-      "communes": [
-        "Diego de Almagro",
-        "Copiapó",
-        "Tierra Amarilla",
-        "Vallenar",
-        "Alto del Carmen"
-      ],
-      "source": "SENAPRED - Alerta Roja oficial",
-      "detail": "Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
-      "officialDeclaredAt": "17-12-2026 16:56",
-      "officialUpdatedAt": "18-12-2026 17:22",
-      "verifiedAt": "19-12-2026 12:30",
-      "history": [
-        {
-          "at": "15-12-2026 11:43",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        },
-        {
-          "at": "17-12-2026 16:56",
-          "level": "Roja",
-          "action": "Se declara Alerta Roja"
-        },
-        {
-          "at": "18-12-2026 17:22",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        }
-      ]
-    },
-    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-ANTOFAGASTA-SIERRA-GORDA-Y-MARIA-",
       "level": "Roja",
       "hazard": "Calor extremo",
@@ -59,8 +23,8 @@
       "detail": "Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
       "officialDeclaredAt": "17-12-2026 15:53",
-      "officialUpdatedAt": "18-12-2026 16:16",
-      "verifiedAt": "19-12-2026 12:30",
+      "officialUpdatedAt": "19-12-2026 14:34",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "12-12-2026 18:07",
@@ -91,6 +55,47 @@
           "at": "18-12-2026 16:16",
           "level": "Roja",
           "action": "Se modifica cobertura Alerta Roja"
+        },
+        {
+          "at": "19-12-2026 14:34",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-DIEGO-DE-ALMAGRO-COPIAPO-TIERRA-A",
+      "level": "Roja",
+      "hazard": "Calor extremo",
+      "region": "Región de Atacama",
+      "communes": [
+        "Diego de Almagro",
+        "Copiapó",
+        "Tierra Amarilla",
+        "Vallenar",
+        "Alto del Carmen"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Se declara Alerta Roja para las comunas de Diego de Almagro, Copiapó, Tierra Amarilla, Vallenar y Alto del Carmen por calor extremo y cancela Alerta Amarilla por calor intenso",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55",
+      "officialDeclaredAt": "17-12-2026 16:56",
+      "officialUpdatedAt": "18-12-2026 17:22",
+      "verifiedAt": "19-12-2026 16:53",
+      "history": [
+        {
+          "at": "15-12-2026 11:43",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "17-12-2026 16:56",
+          "level": "Roja",
+          "action": "Se declara Alerta Roja"
+        },
+        {
+          "at": "18-12-2026 17:22",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
         }
       ]
     },
@@ -121,7 +126,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-region-de-coquimbo-por-calor-extremo-2026-12-18-16-03-00",
       "officialDeclaredAt": "18-12-2026 16:01",
       "officialUpdatedAt": "",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "18-12-2026 16:01",
@@ -143,7 +148,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "02-12-2026 18:30",
       "officialUpdatedAt": "03-12-2026 15:10",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -196,7 +201,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "17-12-2026 13:15",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -313,7 +318,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "15-12-2026 11:20",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -390,7 +395,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -399,38 +404,6 @@
         },
         {
           "at": "10-11-2026 21:26",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        }
-      ]
-    },
-    {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-LA-CRUZ-POR-INCENDIO-FORESTAL-2026-12-1",
-      "level": "Roja",
-      "hazard": "Incendio forestal",
-      "region": "Región de Valparaíso",
-      "communes": [
-        "La Cruz"
-      ],
-      "source": "SENAPRED - Alerta Roja oficial",
-      "detail": "Se declara Alerta Roja para la comuna de La Cruz por incendio forestal",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00",
-      "officialDeclaredAt": "18-12-2026 21:30",
-      "officialUpdatedAt": "19-12-2026 10:34",
-      "verifiedAt": "19-12-2026 12:30",
-      "history": [
-        {
-          "at": "18-12-2026 21:30",
-          "level": "Roja",
-          "action": "Se declara Alerta Roja"
-        },
-        {
-          "at": "18-12-2026 23:56",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "19-12-2026 10:34",
           "level": "Roja",
           "action": "Monitoreo Alerta Roja"
         }
@@ -449,7 +422,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -481,7 +454,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-puerto-montt-por-tornado-2026-12-17-20-36-03",
       "officialDeclaredAt": "17-12-2026 20:33",
       "officialUpdatedAt": "18-12-2026 02:51",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "17-12-2026 20:33",
@@ -508,7 +481,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -532,7 +505,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -576,7 +549,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "19-12-2026 12:30",
+      "verifiedAt": "19-12-2026 16:53",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -616,8 +589,59 @@
       ]
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "at": "19-12-2026 15:47",
+      "type": "cancelled",
+      "level": "Amarilla",
+      "hazard": "Incendio forestal",
+      "region": "Región de Valparaíso",
+      "communes": [
+        "La Cruz"
+      ],
+      "detail": "Se cancela Alerta Amarilla para la Comuna de La Cruz por incendio forestal",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-la-cruz-por-incendio-forestal-2026-12-18-21-35-00"
+    }
+  ],
   "preventive": [
+    {
+      "at": "19-12-2026 15:44",
+      "hazard": "Evento meteorológico",
+      "region": "Región de O'Higgins",
+      "communes": [
+        "Mostazal",
+        "Codegua",
+        "Rancagua",
+        "Machalí",
+        "Requínoa",
+        "Rengo",
+        "Malloa",
+        "San Fernando",
+        "Chimbarongo"
+      ],
+      "regions": [
+        "06"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
+    },
+    {
+      "at": "19-12-2026 15:14",
+      "hazard": "Viento",
+      "region": "Región de Atacama",
+      "communes": [
+        "Chañaral",
+        "Caldera",
+        "Copiapó",
+        "Huasco",
+        "Freirina"
+      ],
+      "regions": [
+        "03"
+      ],
+      "detail": "Se Modifica cobertura de Alerta Temprana Preventiva para las comunas de Chañaral, Caldera, Copiapó, Huasco y Freirina por viento",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
+    },
     {
       "at": "19-12-2026 11:59",
       "hazard": "Evento meteorológico",
@@ -755,20 +779,6 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18"
     },
     {
-      "at": "15-12-2026 16:09",
-      "hazard": "Viento",
-      "region": "Región de Atacama",
-      "communes": [
-        "Huasco",
-        "Freirina"
-      ],
-      "regions": [
-        "03"
-      ],
-      "detail": "Se declara Alerta Temprana Preventiva para las comunas de Huasco y Freirina por viento",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-huasco-y-freirina-por-viento-2026-12-15-16-10-56"
-    },
-    {
       "at": "04-12-2026 19:45",
       "hazard": "Evento zoosanitario",
       "region": "Región de Los Ríos",
@@ -807,5 +817,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-19T12:30:52-03:00"
+  "generatedAt": "2026-12-19T16:53:58-03:00"
 }
