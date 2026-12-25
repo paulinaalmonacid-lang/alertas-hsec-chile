@@ -4,92 +4,6 @@
   "note": "Feed operativo HSEC. Solo Alertas Amarillas y Rojas SENAPRED. Distingue fecha oficial y verificacion. history = boletines oficiales de cada alerta; recentChanges = cancelaciones oficiales de los ultimos 14 dias.",
   "alerts": [
     {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LAS-COMUNAS-DE-ANTOFAGASTA-SIERRA-GORDA-Y-MARIA-",
-      "level": "Roja",
-      "hazard": "Calor extremo",
-      "region": "Región de Antofagasta",
-      "communes": [
-        "Antofagasta",
-        "Mejillones",
-        "Tocopilla",
-        "Taltal",
-        "San Pedro de Atacama"
-      ],
-      "source": "SENAPRED - Alerta Roja oficial",
-      "detail": "Se declara Alerta Roja para las comunas de Antofagasta, Sierra Gorda, María Elena, Calama, San Pedro de Atacama y Taltal por calor extremo y cancela Alerta Amarilla por calor intenso",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49",
-      "officialDeclaredAt": "17-12-2026 15:53",
-      "officialUpdatedAt": "24-12-2026 18:58",
-      "verifiedAt": "24-12-2026 23:40",
-      "history": [
-        {
-          "at": "12-12-2026 18:07",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        },
-        {
-          "at": "15-12-2026 15:02",
-          "level": "Amarilla",
-          "action": "Se modifica cobertura de Alerta Amarilla"
-        },
-        {
-          "at": "16-12-2026 15:56",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        },
-        {
-          "at": "16-12-2026 21:11",
-          "level": "Amarilla",
-          "action": "Se modifica Alerta Amarilla"
-        },
-        {
-          "at": "17-12-2026 15:53",
-          "level": "Roja",
-          "action": "Se declara Alerta Roja"
-        },
-        {
-          "at": "18-12-2026 16:16",
-          "level": "Roja",
-          "action": "Se modifica cobertura Alerta Roja"
-        },
-        {
-          "at": "19-12-2026 14:34",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "19-12-2026 18:19",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "20-12-2026 17:15",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "22-12-2026 16:49",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "22-12-2026 21:26",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        },
-        {
-          "at": "23-12-2026 12:32",
-          "level": "Roja",
-          "action": "Se modifica cobertura de Alerta Roja"
-        },
-        {
-          "at": "24-12-2026 18:58",
-          "level": "Roja",
-          "action": "Monitoreo Alerta Roja"
-        }
-      ]
-    },
-    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-ALTO-DEL-CARMEN-POR-DESBORDE-2026-11-10",
       "level": "Roja",
       "hazard": "Desborde",
@@ -102,7 +16,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "24-12-2026 14:11",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -190,7 +104,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "17-12-2026 13:15",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -307,7 +221,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -334,7 +248,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -366,7 +280,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -388,7 +302,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "21-12-2026 16:31",
       "officialUpdatedAt": "",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -442,7 +356,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -486,7 +400,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "24-12-2026 23:40",
+      "verifiedAt": "25-12-2026 08:38",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -524,33 +438,76 @@
           "action": "Modifica cobertura de Alerta Amarilla"
         }
       ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-TEMPRANA-PREVENTIVA-PARA-LA-COMUNA-DE-TOCOPILLA-POR-PRECIPITAC",
+      "level": "Amarilla",
+      "hazard": "Precipitaciones",
+      "region": "Región de Antofagasta",
+      "communes": [
+        "Tocopilla"
+      ],
+      "source": "SENAPRED - Alerta Amarilla oficial",
+      "detail": "Monitoreo Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
+      "officialDeclaredAt": "25-12-2026 04:39",
+      "officialUpdatedAt": "25-12-2026 06:51",
+      "verifiedAt": "25-12-2026 08:38",
+      "history": [
+        {
+          "at": "25-12-2026 03:39",
+          "level": "Verde",
+          "action": "Se declara Alerta Temprana Preventiva"
+        },
+        {
+          "at": "25-12-2026 04:39",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "25-12-2026 06:51",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
+        }
+      ]
     }
   ],
   "recentChanges": [
     {
-      "at": "24-12-2026 19:41",
+      "at": "25-12-2026 01:09",
       "type": "cancelled",
       "level": "Roja",
       "hazard": "Calor extremo",
-      "region": "Región de Atacama",
+      "region": "Región de Antofagasta",
       "communes": [
-        "Alto del Carmen",
-        "Freirina",
-        "Huasco",
-        "Copiapó",
-        "Caldera",
-        "Chañaral",
-        "Tierra Amarilla",
-        "Diego de Almagro",
-        "Vallenar"
+        "Antofagasta",
+        "Mejillones",
+        "Tocopilla",
+        "Taltal",
+        "San Pedro de Atacama"
       ],
-      "detail": "Se cancela Alerta Roja para la Región de Atacama por calor extremo",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-diego-de-almagro-copiapo-tierra-amarilla-vallenar-y-alto-del-carmen-por-calor-intenso-2026-12-15-12-04-55"
+      "detail": "Se cancela Alerta Roja para las comunas de Antofagasta, Mejillones, Tocopilla, Taltal y San Pedro de Atacama por calor extremo",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-antofagasta-sierra-gorda-y-maria-elena-por-calor-intenso-2026-12-12-18-10-49"
     }
   ],
   "preventive": [
     {
-      "at": "24-12-2026 16:27",
+      "at": "25-12-2026 01:05",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Arica y Parinacota",
+      "communes": [
+        "Camarones",
+        "Putre",
+        "General Lagos"
+      ],
+      "regions": [
+        "15"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
+    },
+    {
+      "at": "25-12-2026 00:59",
       "hazard": "Evento meteorológico",
       "region": "Región de Tarapacá",
       "communes": [
@@ -588,21 +545,6 @@
       ],
       "detail": "Se modifica evento de Alerta Temprana Preventiva para la Región de Magallanes y de la Antártica Chilena por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-magallanes-y-de-la-antartica-chilena-por-tormentas-electricas-2026-12-23-13-42-07"
-    },
-    {
-      "at": "24-12-2026 16:09",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Arica y Parinacota",
-      "communes": [
-        "Camarones",
-        "Putre",
-        "General Lagos"
-      ],
-      "regions": [
-        "15"
-      ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
     },
     {
       "at": "24-12-2026 15:47",
@@ -972,5 +914,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-24T23:40:00-03:00"
+  "generatedAt": "2026-12-25T08:38:59-03:00"
 }
