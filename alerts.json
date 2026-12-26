@@ -22,7 +22,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "25-12-2026 14:55",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -144,7 +144,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "24-12-2026 14:11",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -226,7 +226,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -237,28 +237,6 @@
           "at": "10-11-2026 21:26",
           "level": "Roja",
           "action": "Monitoreo Alerta Roja"
-        }
-      ]
-    },
-    {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-RENCA-POR-INCENDIO-FORESTAL-2026-12-25-",
-      "level": "Roja",
-      "hazard": "Incendio forestal",
-      "region": "Región Metropolitana de Santiago",
-      "communes": [
-        "Renca"
-      ],
-      "source": "SENAPRED - Alerta Roja oficial",
-      "detail": "Se declara Alerta Roja para la comuna de Renca por incendio forestal",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37",
-      "officialDeclaredAt": "25-12-2026 19:01",
-      "officialUpdatedAt": "",
-      "verifiedAt": "25-12-2026 20:29",
-      "history": [
-        {
-          "at": "25-12-2026 19:01",
-          "level": "Roja",
-          "action": "Se declara Alerta Roja"
         }
       ]
     },
@@ -275,7 +253,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -307,7 +285,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -329,7 +307,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "21-12-2026 16:31",
       "officialUpdatedAt": "",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -383,7 +361,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -427,7 +405,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -479,7 +457,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02",
       "officialDeclaredAt": "25-12-2026 04:39",
       "officialUpdatedAt": "25-12-2026 11:45",
-      "verifiedAt": "25-12-2026 20:29",
+      "verifiedAt": "26-12-2026 04:23",
       "history": [
         {
           "at": "25-12-2026 03:39",
@@ -509,8 +487,70 @@
       ]
     }
   ],
-  "recentChanges": [],
+  "recentChanges": [
+    {
+      "at": "25-12-2026 21:38",
+      "type": "cancelled",
+      "level": "Roja",
+      "hazard": "Incendio forestal",
+      "region": "Región Metropolitana de Santiago",
+      "communes": [
+        "Renca"
+      ],
+      "detail": "Se cancela Alerta Roja para la comuna de Renca por incendio forestal",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37"
+    }
+  ],
   "preventive": [
+    {
+      "at": "25-12-2026 23:03",
+      "hazard": "Marejadas anormales",
+      "region": "Región de Valparaíso",
+      "communes": [
+        "Juan Fernández"
+      ],
+      "regions": [
+        "05"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39"
+    },
+    {
+      "at": "25-12-2026 22:35",
+      "hazard": "Evento meteorológico",
+      "region": "Región de O'Higgins",
+      "communes": [
+        "Mostazal",
+        "Codegua",
+        "Rancagua",
+        "Machalí",
+        "Requínoa",
+        "Rengo",
+        "Malloa",
+        "San Fernando",
+        "Chimbarongo"
+      ],
+      "regions": [
+        "06"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para las comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
+    },
+    {
+      "at": "25-12-2026 21:45",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Arica y Parinacota",
+      "communes": [
+        "Camarones",
+        "Putre",
+        "General Lagos"
+      ],
+      "regions": [
+        "15"
+      ],
+      "detail": "Monitoreo Alerta Temprana Preventiva para la provincia de Parinacota y comuna de Camarones por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
+    },
     {
       "at": "25-12-2026 19:22",
       "hazard": "Tormentas eléctricas",
@@ -678,21 +718,6 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52"
     },
     {
-      "at": "25-12-2026 16:39",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Arica y Parinacota",
-      "communes": [
-        "Camarones",
-        "Putre",
-        "General Lagos"
-      ],
-      "regions": [
-        "15"
-      ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para la Provincia de Parinacota y comuna de Camarones por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-comuna-de-camarones-por-tormentas-electricas-2026-12-18-16-54-54"
-    },
-    {
       "at": "25-12-2026 16:35",
       "hazard": "Evento meteorológico",
       "region": "Región del Maule",
@@ -777,73 +802,6 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-lagos-por-evento-meteorologico-2026-12-16-15-38-18"
     },
     {
-      "at": "22-12-2026 16:15",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Ñuble",
-      "communes": [
-        "Bulnes",
-        "Chillán Viejo",
-        "Chillán",
-        "Yungay",
-        "Quillón",
-        "San Carlos",
-        "Treguaco",
-        "Ranquil",
-        "Portezuelo",
-        "Cobquecura",
-        "Quirihue",
-        "Coelemu",
-        "Ninhue",
-        "Pinto",
-        "San Ignacio",
-        "Pemuco",
-        "San Nicolás",
-        "San Fabián",
-        "Ñiquén",
-        "El Carmen",
-        "Coihueco"
-      ],
-      "regions": [
-        "16"
-      ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para la región de Ñuble por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-uble-por-evento-meteorologico-2026-12-21-15-53-23"
-    },
-    {
-      "at": "21-12-2026 12:35",
-      "hazard": "Marejadas anormales",
-      "region": "Región de Valparaíso",
-      "communes": [
-        "Juan Fernández"
-      ],
-      "regions": [
-        "05"
-      ],
-      "detail": "Se declara Alerta Temprana Preventiva para las comunas del borde costero continental entre las regiones de Arica y Parinacota y Biobío y para la comuna de Juan Fernández, Región de Valparaíso, por marejadas anormales",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-del-borde-costero-continental-entre-las-regiones-de-arica-y-parinacota-y-biobio-y-para-la-comuna-de-juan-fernandez-region-de-valparaiso-por-marejadas-anniormales-2026-12-21-12-38-39"
-    },
-    {
-      "at": "20-12-2026 17:57",
-      "hazard": "Evento meteorológico",
-      "region": "Región de O'Higgins",
-      "communes": [
-        "Mostazal",
-        "Codegua",
-        "Rancagua",
-        "Machalí",
-        "Requínoa",
-        "Rengo",
-        "Malloa",
-        "San Fernando",
-        "Chimbarongo"
-      ],
-      "regions": [
-        "06"
-      ],
-      "detail": "Monitoreo Alerta Temprana Preventiva para las Comunas de Mostazal, Codegua, Rancagua, Machalí, Requínoa, Rengo, Malloa, San Fernando y Chimbarongo por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-mostazal-codegua-rancagua-machali-requinoa-rengo-malloa-san-fernando-y-chimbarongo-por-evento-meteorologico-2026-12-19-16-11-15"
-    },
-    {
       "at": "19-12-2026 21:43",
       "hazard": "Amenaza de incendios forestales",
       "region": "Región de Atacama",
@@ -915,5 +873,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-25T20:29:36-03:00"
+  "generatedAt": "2026-12-26T04:23:24-03:00"
 }
