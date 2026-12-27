@@ -22,7 +22,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "25-12-2026 14:55",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -144,7 +144,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
       "officialUpdatedAt": "24-12-2026 14:11",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -226,7 +226,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -253,7 +253,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -285,7 +285,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -307,7 +307,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "21-12-2026 16:31",
       "officialUpdatedAt": "",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -361,7 +361,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -405,7 +405,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
       "officialDeclaredAt": "09-11-2026 02:12",
       "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "09-11-2026 02:12",
@@ -457,7 +457,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12",
       "officialDeclaredAt": "26-12-2026 15:48",
       "officialUpdatedAt": "",
-      "verifiedAt": "26-12-2026 22:41",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "26-12-2026 15:48",
@@ -478,46 +478,26 @@
       "detail": "Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
       "officialDeclaredAt": "26-12-2026 16:11",
-      "officialUpdatedAt": "",
-      "verifiedAt": "26-12-2026 22:41",
+      "officialUpdatedAt": "27-12-2026 02:02",
+      "verifiedAt": "27-12-2026 08:16",
       "history": [
         {
           "at": "26-12-2026 16:11",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "27-12-2026 02:02",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
         }
       ]
     }
   ],
-  "recentChanges": [
-    {
-      "at": "26-12-2026 20:34",
-      "type": "cancelled",
-      "level": "Roja",
-      "hazard": "Incendio forestal",
-      "region": "Región del Libertador Gral. Bernardo O'Higgins",
-      "communes": [
-        "Marchigüe"
-      ],
-      "detail": "Se cancela Alerta Roja para la comuna de Marchigüe por incendio forestal",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20"
-    },
-    {
-      "at": "26-12-2026 21:46",
-      "type": "cancelled",
-      "level": "Amarilla",
-      "hazard": "Precipitaciones",
-      "region": "Región de Antofagasta",
-      "communes": [
-        "Tocopilla"
-      ],
-      "detail": "Se cancela Alerta Amarilla para la comuna de Tocopilla por precipitaciones",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-tocopilla-por-precipitaciones-2026-12-25-04-03-02"
-    }
-  ],
+  "recentChanges": [],
   "preventive": [
     {
-      "at": "26-12-2026 21:05",
+      "at": "27-12-2026 02:57",
       "hazard": "Evento meteorológico",
       "region": "Región de Tarapacá",
       "communes": [
@@ -956,5 +936,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-comuna-de-alto-del-carmen-por-crecida-2026-09-26-02-27-03"
     }
   ],
-  "generatedAt": "2026-12-26T22:41:01-03:00"
+  "generatedAt": "2026-12-27T08:16:03-03:00"
 }
