@@ -15,8 +15,8 @@
       "detail": "Se declara alerta roja para la comuna de Alto del Carmen por desborde",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-alto-del-carmen-por-desborde-2026-11-10-18-43-26",
       "officialDeclaredAt": "10-11-2026 18:41",
-      "officialUpdatedAt": "29-12-2026 21:01",
-      "verifiedAt": "30-12-2026 08:59",
+      "officialUpdatedAt": "30-12-2026 15:15",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "10-11-2026 18:41",
@@ -97,6 +97,11 @@
           "at": "29-12-2026 21:01",
           "level": "Roja",
           "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "30-12-2026 15:15",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
         }
       ]
     },
@@ -119,7 +124,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-monte-patria-por-crecida-2026-11-06-23-35-42",
       "officialDeclaredAt": "09-11-2026 00:25",
       "officialUpdatedAt": "28-12-2026 14:21",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "06-11-2026 23:35",
@@ -246,7 +251,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-rio-hurtado-por-desborde-2026-11-09-03-47-13",
       "officialDeclaredAt": "09-11-2026 03:46",
       "officialUpdatedAt": "10-11-2026 21:26",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "09-11-2026 03:46",
@@ -255,6 +260,38 @@
         },
         {
           "at": "10-11-2026 21:26",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-ROJA-PARA-LA-COMUNA-DE-LAMPA-POR-INCENDIO-FORESTAL-2026-12-30-",
+      "level": "Roja",
+      "hazard": "Incendio forestal",
+      "region": "Región Metropolitana de Santiago",
+      "communes": [
+        "Lampa"
+      ],
+      "source": "SENAPRED - Alerta Roja oficial",
+      "detail": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
+      "officialDeclaredAt": "30-12-2026 16:21",
+      "officialUpdatedAt": "30-12-2026 20:28",
+      "verifiedAt": "30-12-2026 20:59",
+      "history": [
+        {
+          "at": "30-12-2026 16:21",
+          "level": "Roja",
+          "action": "Se declara Alerta Roja"
+        },
+        {
+          "at": "30-12-2026 18:43",
+          "level": "Roja",
+          "action": "Monitoreo Alerta Roja"
+        },
+        {
+          "at": "30-12-2026 20:28",
           "level": "Roja",
           "action": "Monitoreo Alerta Roja"
         }
@@ -273,7 +310,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-arauco-por-remocion-en-masa-2026-10-20-21-44-09",
       "officialDeclaredAt": "20-10-2026 21:43",
       "officialUpdatedAt": "29-10-2026 13:30",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "20-10-2026 21:43",
@@ -305,7 +342,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-antofagasta-por-alteracion-sanitaria-2026-06-19-19-58-06",
       "officialDeclaredAt": "19-06-2026 19:57",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "19-06-2026 19:57",
@@ -356,7 +393,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-del-maule-por-calor-intenso-2026-12-29-13-46-30",
       "officialDeclaredAt": "29-12-2026 13:39",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "29-12-2026 13:39",
@@ -429,7 +466,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-metropolitana-por-calor-intenso-2026-12-28-18-23-09",
       "officialDeclaredAt": "28-12-2026 18:19",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "28-12-2026 18:19",
@@ -471,7 +508,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-uble-por-calor-intenso-2026-12-28-18-56-06",
       "officialDeclaredAt": "28-12-2026 18:13",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "28-12-2026 18:13",
@@ -504,7 +541,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-provincias-de-san-felipe-y-los-andes-y-las-comunas-de-petorca-y-cabildo-por-calor-intenso-2026-12-27-16-36-54",
       "officialDeclaredAt": "27-12-2026 15:22",
       "officialUpdatedAt": "28-12-2026 14:44",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "27-12-2026 15:22",
@@ -563,12 +600,76 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-region-de-ohiggins-por-calor-intenso-2026-12-28-14-04-13",
       "officialDeclaredAt": "28-12-2026 14:01",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "28-12-2026 14:01",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla"
+        }
+      ]
+    },
+    {
+      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-COMUNA-DE-SALAMANCA-POR-CRECIDA-2026-11-09-02",
+      "level": "Amarilla",
+      "hazard": "Crecida",
+      "region": "Región de Coquimbo",
+      "communes": [
+        "La Higuera",
+        "La Serena",
+        "Coquimbo",
+        "Combarbalá",
+        "Andacollo",
+        "Punitaqui",
+        "Canela",
+        "Los Vilos"
+      ],
+      "source": "SENAPRED - Alerta Amarilla oficial",
+      "detail": "Se declara Alerta Amarilla para la comuna de Salamanca por crecida",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
+      "officialDeclaredAt": "09-11-2026 02:12",
+      "officialUpdatedAt": "30-12-2026 15:41",
+      "verifiedAt": "30-12-2026 20:59",
+      "history": [
+        {
+          "at": "09-11-2026 02:12",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Amarilla"
+        },
+        {
+          "at": "10-11-2026 01:25",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
+        },
+        {
+          "at": "10-11-2026 06:12",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
+        },
+        {
+          "at": "10-11-2026 09:48",
+          "level": "Amarilla",
+          "action": "Se modifica cobertura de Alerta Amarilla"
+        },
+        {
+          "at": "10-11-2026 21:05",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
+        },
+        {
+          "at": "11-11-2026 00:01",
+          "level": "Amarilla",
+          "action": "Se modifica cobertura Alerta Amarilla"
+        },
+        {
+          "at": "11-11-2026 16:01",
+          "level": "Amarilla",
+          "action": "Modifica cobertura de Alerta Amarilla"
+        },
+        {
+          "at": "30-12-2026 15:41",
+          "level": "Amarilla",
+          "action": "Monitoreo Alerta Amarilla"
         }
       ]
     },
@@ -585,7 +686,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-tierra-amarilla-por-crecida-2026-11-15-20-54-08",
       "officialDeclaredAt": "21-12-2026 16:31",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "15-11-2026 20:52",
@@ -639,7 +740,7 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-las-comunas-de-huasco-freirina-y-vallenar-por-crecida-2026-11-14-21-37-54",
       "officialDeclaredAt": "14-11-2026 21:33",
       "officialUpdatedAt": "07-12-2026 16:34",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "14-11-2026 21:33",
@@ -664,65 +765,6 @@
       ]
     },
     {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-COMUNA-DE-SALAMANCA-POR-CRECIDA-2026-11-09-02",
-      "level": "Amarilla",
-      "hazard": "Crecida",
-      "region": "Región de Coquimbo",
-      "communes": [
-        "La Higuera",
-        "La Serena",
-        "Coquimbo",
-        "Combarbalá",
-        "Andacollo",
-        "Punitaqui",
-        "Canela",
-        "Los Vilos"
-      ],
-      "source": "SENAPRED - Alerta Amarilla oficial",
-      "detail": "Se declara Alerta Amarilla para la comuna de Salamanca por crecida",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-salamanca-por-crecida-2026-11-09-02-13-13",
-      "officialDeclaredAt": "09-11-2026 02:12",
-      "officialUpdatedAt": "11-11-2026 16:01",
-      "verifiedAt": "30-12-2026 08:59",
-      "history": [
-        {
-          "at": "09-11-2026 02:12",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        },
-        {
-          "at": "10-11-2026 01:25",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        },
-        {
-          "at": "10-11-2026 06:12",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        },
-        {
-          "at": "10-11-2026 09:48",
-          "level": "Amarilla",
-          "action": "Se modifica cobertura de Alerta Amarilla"
-        },
-        {
-          "at": "10-11-2026 21:05",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        },
-        {
-          "at": "11-11-2026 00:01",
-          "level": "Amarilla",
-          "action": "Se modifica cobertura Alerta Amarilla"
-        },
-        {
-          "at": "11-11-2026 16:01",
-          "level": "Amarilla",
-          "action": "Modifica cobertura de Alerta Amarilla"
-        }
-      ]
-    },
-    {
       "id": "SENAPRED-SE-DECLARA-ALERTA-TEMPRANA-PREVENTIVA-PARA-LA-PROVINCIA-DEL-TAMARUGAL-POR-EVENTO",
       "level": "Amarilla",
       "hazard": "Evento meteorológico",
@@ -738,8 +780,8 @@
       "detail": "Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18",
       "officialDeclaredAt": "27-12-2026 14:03",
-      "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "officialUpdatedAt": "30-12-2026 11:37",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "24-12-2026 10:25",
@@ -785,6 +827,11 @@
           "at": "27-12-2026 14:03",
           "level": "Amarilla",
           "action": "Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva"
+        },
+        {
+          "at": "30-12-2026 11:37",
+          "level": "Amarilla",
+          "action": "Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla"
         }
       ]
     },
@@ -801,7 +848,7 @@
       "officialUrl": "https://senapred.cl/alerta/monitoreo-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-28-20-41-27",
       "officialDeclaredAt": "28-12-2026 20:36",
       "officialUpdatedAt": "",
-      "verifiedAt": "30-12-2026 08:59",
+      "verifiedAt": "30-12-2026 20:59",
       "history": [
         {
           "at": "28-12-2026 20:36",
@@ -809,37 +856,206 @@
           "action": "Monitoreo Alerta Amarilla"
         }
       ]
-    },
+    }
+  ],
+  "recentChanges": [
     {
-      "id": "SENAPRED-SE-DECLARA-ALERTA-AMARILLA-PARA-LA-COMUNA-DE-PUERTO-MONTT-POR-INTERRUPCION-DE-SE",
+      "at": "30-12-2026 17:04",
+      "type": "cancelled",
       "level": "Amarilla",
       "hazard": "Interrupción de servicio básico de agua potable",
       "region": "Región de los Lagos",
       "communes": [
         "Puerto Montt"
       ],
-      "source": "SENAPRED - Alerta Amarilla oficial",
-      "detail": "Se declara Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07",
-      "officialDeclaredAt": "26-12-2026 16:11",
-      "officialUpdatedAt": "27-12-2026 02:02",
-      "verifiedAt": "30-12-2026 08:59",
-      "history": [
-        {
-          "at": "26-12-2026 16:11",
-          "level": "Amarilla",
-          "action": "Se declara Alerta Amarilla"
-        },
-        {
-          "at": "27-12-2026 02:02",
-          "level": "Amarilla",
-          "action": "Monitoreo Alerta Amarilla"
-        }
-      ]
+      "detail": "Se cancela Alerta Amarilla para la comuna de Puerto Montt por interrupción de servicio básico de agua potable",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-puerto-montt-por-interrupcion-de-servicio-basico-de-agua-potable-2026-12-26-16-14-07"
     }
   ],
-  "recentChanges": [],
   "preventive": [
+    {
+      "at": "30-12-2026 16:40",
+      "hazard": "Amenaza de incendios forestales",
+      "region": "Región de La Araucanía",
+      "communes": [
+        "Cholchol",
+        "Cunco",
+        "Freire",
+        "Galvarino",
+        "Nueva Imperial",
+        "Perquenco",
+        "Pitrufquén",
+        "Temuco",
+        "Teodoro Schmidt",
+        "Vilcún",
+        "Angol",
+        "Collipulli",
+        "Curacautín",
+        "Ercilla",
+        "Los Sauces",
+        "Lumaco",
+        "Purén",
+        "Renaico",
+        "Traiguén",
+        "Victoria",
+        "Gorbea",
+        "Lautaro",
+        "Lonquimay",
+        "Carahue",
+        "Toltén",
+        "Loncoche",
+        "Curarrehue",
+        "Saavedra",
+        "Villarrica",
+        "Pucón",
+        "Padre Las Casas",
+        "Melipeuco"
+      ],
+      "regions": [
+        "09"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-amenaza-de-incendios-forestales-2026-12-30-20-02-25"
+    },
+    {
+      "at": "30-12-2026 16:39",
+      "hazard": "Amenaza de incendios forestales",
+      "region": "Región del Biobío",
+      "communes": [
+        "Cañete",
+        "Contulmo",
+        "Curanilahue",
+        "Lebu",
+        "Los Alamos",
+        "Laja",
+        "Los Angeles",
+        "Mulchén",
+        "Nacimiento",
+        "Negrete",
+        "Quilaco",
+        "Quilleco",
+        "San Rosendo",
+        "Tucapel",
+        "Chiguayante",
+        "Concepción",
+        "Coronel",
+        "Florida",
+        "Hualqui",
+        "Lota",
+        "San Pedro de la Paz",
+        "Santa Juana",
+        "Yumbel",
+        "Cabrero",
+        "Antuco",
+        "Alto Biobío",
+        "Tirúa",
+        "Hualpén",
+        "Talcahuano",
+        "Penco",
+        "Tomé",
+        "Arauco",
+        "Santa Bárbara"
+      ],
+      "regions": [
+        "08"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-16-42-24"
+    },
+    {
+      "at": "30-12-2026 15:49",
+      "hazard": "Tormentas eléctricas",
+      "region": "Región de Antofagasta",
+      "communes": [
+        "Antofagasta",
+        "Taltal",
+        "Calama",
+        "San Pedro de Atacama",
+        "Ollagüe"
+      ],
+      "regions": [
+        "02"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la provincia de El Loa y las comunas de Antofagasta y Taltal por tormentas eléctricas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-el-loa-y-las-comunas-de-antofagasta-y-taltal-por-tormentas-electricas-2026-12-30-15-50-30"
+    },
+    {
+      "at": "30-12-2026 15:45",
+      "hazard": "Tormentas eléctricas",
+      "region": "Región de Arica y Parinacota",
+      "communes": [
+        "Camarones",
+        "Putre",
+        "General Lagos"
+      ],
+      "regions": [
+        "15"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la provincia de Parinacota y la comuna de Camarones por tormentas eléctricas",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-de-parinacota-y-la-comuna-de-camarones-por-tormentas-electricas-2026-12-30-15-46-34"
+    },
+    {
+      "at": "30-12-2026 12:28",
+      "hazard": "Amenaza de incendios forestales",
+      "region": "Región del Biobío",
+      "communes": [
+        "Cañete",
+        "Contulmo",
+        "Curanilahue",
+        "Lebu",
+        "Los Alamos",
+        "Laja",
+        "Los Angeles",
+        "Mulchén",
+        "Nacimiento",
+        "Negrete",
+        "Quilaco",
+        "Quilleco",
+        "San Rosendo",
+        "Tucapel",
+        "Chiguayante",
+        "Concepción",
+        "Coronel",
+        "Florida",
+        "Hualqui",
+        "Lota",
+        "San Pedro de la Paz",
+        "Santa Juana",
+        "Yumbel",
+        "Cabrero",
+        "Antuco",
+        "Alto Biobío",
+        "Tirúa",
+        "Hualpén",
+        "Talcahuano",
+        "Penco",
+        "Tomé",
+        "Arauco",
+        "Santa Bárbara"
+      ],
+      "regions": [
+        "08"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08"
+    },
+    {
+      "at": "30-12-2026 11:37",
+      "hazard": "Evento meteorológico",
+      "region": "Región de Tarapacá",
+      "communes": [
+        "Camiña",
+        "Colchane",
+        "Pozo Almonte",
+        "Huara",
+        "Pica"
+      ],
+      "regions": [
+        "01"
+      ],
+      "detail": "Se declara Alerta Temprana Preventiva y cancela Alerta Amarilla para la provincia del Tamarugal por evento meteorológico",
+      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
+    },
     {
       "at": "29-12-2026 20:41",
       "hazard": "Crecida",
@@ -900,23 +1116,6 @@
       ],
       "detail": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50"
-    },
-    {
-      "at": "27-12-2026 14:03",
-      "hazard": "Evento meteorológico",
-      "region": "Región de Tarapacá",
-      "communes": [
-        "Camiña",
-        "Colchane",
-        "Pozo Almonte",
-        "Huara",
-        "Pica"
-      ],
-      "regions": [
-        "01"
-      ],
-      "detail": "Se declara Alerta Amarilla y cancela Alerta Temprana Preventiva para la provincia del Tamarugal por evento meteorológico",
-      "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-provincia-del-tamarugal-por-evento-meteorologico-2026-12-24-10-26-18"
     },
     {
       "at": "26-12-2026 14:56",
@@ -1197,5 +1396,5 @@
       "officialUrl": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-los-rios-por-evento-zoosanitario-2026-04-13-15-31-03"
     }
   ],
-  "generatedAt": "2026-12-30T08:59:50-03:00"
+  "generatedAt": "2026-12-30T20:59:53-03:00"
 }
